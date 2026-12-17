@@ -57,5 +57,5 @@ Follow these steps to run the project locally:
 ### Setup Steps
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/anas-en-naqadi/SmartChargeCampus/smartchargecampus.git
+   git clone https://github.com/anas-en-naqadi/smart-charge-campus/smartchargecampus.git
    cd smartchargecampus
